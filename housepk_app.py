@@ -102,7 +102,7 @@ def api_predict():
     pred = model.predict(X)[0]
     return {"prediction": float(pred)}
 
-print ("Before adding new and alt features")
+print ("Added alt feature")
 
 if __name__ == "__main__":
     app.run(debug=True, port=5000)
